@@ -31,6 +31,16 @@ export default async function AppsPage({
           <br />
           로그인 없이 시작하고, 사용 환경에 맞는 도구를 선택할 수 있습니다.
         </p>
+        <a
+          href="/apps/worksheet-studio/index.html"
+          style={{
+            display: "inline-flex", marginTop: 16, padding: "12px 18px",
+            borderRadius: 12, background: "#00796e", color: "#fff",
+            fontWeight: 700, textDecoration: "none",
+          }}
+        >
+          시지각·쓰기 활동지 만들기 →
+        </a>
       </header>
       <ToolCatalog items={items} />
     </main>
