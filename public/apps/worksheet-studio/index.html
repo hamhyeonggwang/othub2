@@ -1,7 +1,7 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OTHub · 활동지 편집기</title>
 <style>
 
-*{box-sizing:border-box}body{margin:0;color:#253343;font:14px 'Noto Sans KR Variable',sans-serif;letter-spacing:-.35px;--t:#008e80;--b:#e3e7ec}button,input,textarea,select{font:inherit;letter-spacing:inherit;color:inherit;background:white;border:1px solid #dce1e6;border-radius:8px;padding:9px 11px;min-width:0}button,header,.row,h3,nav,footer{display:flex;align-items:center;gap:8px}button{cursor:pointer;justify-content:center;font-weight:550;white-space:nowrap;transition:background .15s}button:hover{background:#f1f6f6}button:active{transform:scale(.98)}button:disabled{opacity:.35;cursor:default}.lucide{width:18px;height:18px;stroke-width:1.8;flex:none}header{height:68px;padding:0 24px;border-bottom:1px solid var(--b);gap:12px}b{font-size:22px;font-weight:850;letter-spacing:-1.2px}header span{height:23px;border-left:1px solid var(--b);margin:0 8px}header input{width:175px;font-size:16px;font-weight:600;border:none;padding:4px}small{color:#85909d;font-size:12px}header small{margin-left:12px}.plain{padding:6px;border:none;background:transparent}.primary{background:var(--t);color:white;border-color:transparent;padding-inline:17px}.primary:hover{background:#00796e}main{display:grid;grid-template-columns:clamp(260px,21vw,310px) 1fr clamp(286px,23vw,340px);height:calc(100dvh - 68px)}aside{overflow:auto;scrollbar-width:thin;padding:22px 19px}h3{margin:0 0 20px;font-size:17px}h3 svg{color:var(--t)}.search{border:1px solid var(--b);padding:0 11px;border-radius:8px;color:#8994a1;background:#fafbfc}.search input{background:none;border:none;padding-left:0;width:100%;color:#253343}nav{margin:17px 0;gap:5px}nav button{flex:1;border:none;color:#66717e;padding:8px 0;border-radius:20px}nav .on{background:#e0f6f2;color:var(--t);font-weight:700}#tiles{display:grid;grid-template-columns:1fr 1fr;gap:13px 11px}#tiles button{position:relative;flex-direction:column;padding:6px 6px 10px;font-size:13px;gap:8px}#tiles svg{width:100%;border-radius:5px}#tiles .on,.seg .on{border-color:var(--t);box-shadow:inset 0 0 0 .5px var(--t);color:var(--t);background:#f3fdfb}#tiles .on:after{content:'✓';position:absolute;right:6px;top:6px;background:var(--t);border-radius:50%;color:white;width:18px;height:18px;font-size:12px}
+*{box-sizing:border-box}body{margin:0;color:#253343;font:14px 'Noto Sans KR Variable',sans-serif;letter-spacing:-.35px;--t:#008e80;--b:#e3e7ec}button,input,textarea,select{font:inherit;letter-spacing:inherit;color:inherit;background:white;border:1px solid #dce1e6;border-radius:8px;padding:9px 11px;min-width:0}button,header,.row,h3,nav,footer{display:flex;align-items:center;gap:8px}button{cursor:pointer;justify-content:center;font-weight:550;white-space:nowrap;transition:background .15s}button:hover{background:#f1f6f6}button:active{transform:scale(.98)}button:disabled{opacity:.35;cursor:default}.lucide{width:18px;height:18px;stroke-width:1.8;flex:none}header{height:68px;padding:0 24px;border-bottom:1px solid var(--b);gap:12px}b{font-size:22px;font-weight:850;letter-spacing:-1.2px}header span{height:23px;border-left:1px solid var(--b);margin:0 8px}header input{width:175px;font-size:16px;font-weight:600;border:none;padding:4px}small{color:#85909d;font-size:12px}header small{margin-left:12px}.plain{padding:6px;border:none;background:transparent}.primary{background:var(--t);color:white;border-color:transparent;padding-inline:17px}.primary:hover{background:#00796e}main{display:grid;grid-template-columns:clamp(260px,21vw,310px) 1fr clamp(286px,23vw,340px);height:calc(100dvh - 68px)}aside{overflow:auto;scrollbar-width:thin;padding:22px 19px}h3{margin:0 0 20px;font-size:17px}#total{margin-left:auto;font-weight:500;white-space:nowrap}@media(max-width:1200px){h3:has(#total){flex-wrap:wrap}}h3 svg{color:var(--t)}.search{border:1px solid var(--b);padding:0 11px;border-radius:8px;color:#8994a1;background:#fafbfc}.search input{background:none;border:none;padding-left:0;width:100%;color:#253343}nav{margin:17px 0;gap:5px}nav button{flex:1;border:none;color:#66717e;padding:8px 0;border-radius:20px}nav .on{background:#e0f6f2;color:var(--t);font-weight:700}#tiles{display:grid;grid-template-columns:1fr 1fr;gap:13px 11px}#tiles button{position:relative;flex-direction:column;padding:6px 6px 10px;font-size:clamp(11px,0.94vw,13px);gap:8px}#tiles svg{width:100%;border-radius:5px}#tiles .on,.seg .on{border-color:var(--t);box-shadow:inset 0 0 0 .5px var(--t);color:var(--t);background:#f3fdfb}#tiles .on:after{content:'✓';position:absolute;right:6px;top:6px;background:var(--t);border-radius:50%;color:white;width:18px;height:18px;font-size:12px}
 section{min-width:0;position:relative;background:radial-gradient(#dce1e7 .85px,transparent 1px) 0 0/16px 16px,#eff2f6;border-inline:1px solid var(--b)}#desk{position:absolute;inset:0;overflow:auto;padding:26px 20px 85px}article{background:white;margin:auto;box-shadow:0 2px 10px #26374b20;aspect-ratio:210/297}article svg{display:block;width:100%}footer{position:absolute;bottom:16px;background:white;left:50%;transform:translateX(-50%);padding:5px 9px;box-shadow:0 2px 10px #2233441a;border-radius:10px;font-size:13px}footer span{width:48px;text-align:center}footer button:last-child{border-left:1px solid var(--b);border-radius:0;padding-left:14px}
 #right{padding-inline:22px}label{display:block;font-weight:550;margin:16px 0 8px;font-size:13px}#right input:not([type=range]),textarea,select{width:100%;font-size:14px}textarea{resize:vertical;display:block;line-height:1.6}hr{border:none;border-top:1px solid var(--b);margin:22px 0}h4{font-size:15px;margin:0 0 14px}.seg{display:flex;gap:6px}.seg button{flex:1;font-size:13px;padding:8px 0}.spread{justify-content:space-between}input[type=range]{padding:0;accent-color:var(--t);width:100%}.colors{gap:12px;margin:12px 3px}.colors button{padding:0;width:24px;height:24px;border-radius:50%;border:none;color:white}.colors .on{outline:2px solid var(--c);outline-offset:2px}.toggle{width:36px;border:none;border-radius:20px;background:#ccd3db;padding:3px;justify-content:start}.toggle.on{background:var(--t);justify-content:end}.toggle:before{content:'';width:15px;height:15px;border-radius:50%;background:white}output{color:var(--t);font-weight:600}#right .spread{margin:15px 0 8px;font-size:13px;font-weight:550}.wide{width:100%;margin-top:22px;color:var(--t);border-color:#9ed6cf}.preview main{grid-template-columns:1fr}.preview aside,.preview header .edit{display:none}#print{display:none}
 @media(max-width:1000px){main{grid-template-columns:206px 1fr 234px}aside,#right{padding:16px 10px}header small.row{display:none}header{gap:5px;padding:0 10px}.colors{gap:7px}}
@@ -9,15 +9,42 @@ section{min-width:0;position:relative;background:radial-gradient(#dce1e7 .85px,t
 @page{size:A4;margin:0}@media print{header,aside,footer{display:none!important}main,section,#desk{display:block;position:static;height:auto;background:none;padding:0;border:none;overflow:visible}article{width:210mm!important;box-shadow:none}}
 </style>
 <header><svg width="34" height="36" viewBox="0 0 34 36"><rect x="2" y="4" width="24" height="29" rx="6" fill="#76dbbf" transform="rotate(-10 14 18)"/><rect x="8" y="3" width="25" height="30" rx="6" fill="#00998a"/><path d="M14 11h13m-13 5h8m-7 6q5 8 11 0" stroke="white" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><b>함쌤</b><a href="/hub/apps" target="_top" style="color:#008e80;font-weight:bold">OTHub</a><span></span><input id="doc" aria-label="문서 이름" maxlength="32"><button class="plain pen" onclick="doc.select()" title="이름 변경"><i data-lucide="pencil"></i></button><small class="row"><i data-lucide="cloud-check"></i><em id="saved" style="font-style:normal">이 기기에 저장됨</em></small><div style="flex:1"></div><button class="plain edit" id="undo" title="실행 취소" onclick="historyMove(-1)"><i data-lucide="undo-2"></i></button><button class="plain edit" id="redo" title="다시 실행" onclick="historyMove(1)"><i data-lucide="redo-2"></i></button><span></span><button onclick="preview()" id="prev"></button><button class="primary" onclick="window.print()"><i data-lucide="download"></i>PDF 저장</button></header>
-<main><aside><h3><i data-lucide="layout-grid"></i>활동 라이브러리</h3><div class="search row"><i data-lucide="search"></i><input type="search" id="search" placeholder="활동 검색" oninput="library()"></div><nav id="tabs"></nav><div id="tiles"></div></aside>
+<main><aside><h3><i data-lucide="layout-grid"></i>활동 라이브러리 <small id="total"></small></h3><div class="search row"><i data-lucide="search"></i><input type="search" id="search" placeholder="활동 검색" oninput="library()"></div><nav id="tabs"></nav><div id="tiles"></div></aside>
 <section><div id="desk"><article id="paper"></article></div><footer><button class="plain" onclick="zoom(-10)" title="축소"><i data-lucide="minus"></i></button><span id="percent"></span><button class="plain" onclick="zoom(10)" title="확대"><i data-lucide="plus"></i></button><button class="plain" onclick="zoom(0)" title="화면에 맞추기"><i data-lucide="maximize"></i></button></footer></section>
 <aside id="right"></aside></main>
 <script>
 const lucide={icons:{"pencil":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/></svg>","cloud-check":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"m17 15-5.5 5.5L9 18\"/><path d=\"M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327\"/></svg>","undo-2":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11\"/></svg>","redo-2":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"m15 14 5-5-5-5\"/><path d=\"M20 9H9.5A5.5 5.5 0 0 0 4 14.5 5.5 5.5 0 0 0 9.5 20H13\"/></svg>","download":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/></svg>","layout-grid":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/></svg>","search":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/></svg>","minus":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/></svg>","plus":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>","maximize":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M8 3H5a2 2 0 0 0-2 2v3\"/><path d=\"M21 8V5a2 2 0 0 0-2-2h-3\"/><path d=\"M3 16v3a2 2 0 0 0 2 2h3\"/><path d=\"M16 21h3a2 2 0 0 0 2-2v-3\"/></svg>","arrow-left":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/></svg>","eye":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>","sliders-horizontal":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/></svg>","check":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M20 6 9 17l-5-5\"/></svg>","shuffle":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"m18 14 4 4-4 4\"/><path d=\"m18 2 4 4-4 4\"/><path d=\"M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22\"/><path d=\"M2 6h1.972a4 4 0 0 1 3.6 2.2\"/><path d=\"M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45\"/></svg>"},createIcons(){document.querySelectorAll("[data-lucide]").forEach(el=>el.outerHTML=this.icons[el.dataset.lucide])}};
 const names=['선 따라 그리기','같은 모양 찾기','점 연결하기','미로 찾기','한글 따라 쓰기','패턴 완성하기','숫자 따라 쓰기','다른 모양 찾기','도형 따라 그리기','알파벳 쓰기']
-const guides=['점선을 따라 동물 친구들에게 먹이를 가져다주세요.','왼쪽과 같은 모양을 찾아 동그라미 하세요.','숫자 순서대로 점을 연결해 보세요.','왼쪽 입구에서 오른쪽 출구까지 길을 찾아보세요.','흐린 글자를 따라 쓰고 빈칸에 써 보세요.','규칙을 찾아 빈칸에 알맞은 모양을 그려 보세요.','숫자를 따라 쓰고 빈칸에 써 보세요.','다른 모양 하나를 찾아 동그라미 하세요.','선을 따라 도형을 그려 보세요.','알파벳을 따라 쓰고 빈칸에 써 보세요.']
-const cat=i=>[1,3,5,7].includes(i)?1:2, categories=['전체','시지각','쓰기 발달'],colors=['#303a47','#929aa6','#009e90','#4488e8','#9464da','#ef7979']
-const defaults=i=>({i,title:i?names[i]:'동물 친구와 선 따라 그리기',guide:guides[i],level:0,count:5,line:0,weight:3,color:1,info:true,num:true,seed:0,letters:({4:'가나다라마바',6:'123456',9:'ABCDEF'})[i]||''})
+const guides=['선을 따라 동물 친구들에게 먹이를 가져다주세요.','왼쪽과 같은 모양을 찾아 동그라미 하세요.','숫자 순서대로 점을 연결해 보세요.','왼쪽 입구에서 오른쪽 출구까지 길을 찾아보세요.','흐린 글자를 따라 쓰고 빈칸에 써 보세요.','규칙을 찾아 빈칸에 알맞은 모양을 그려 보세요.','숫자를 따라 쓰고 빈칸에 써 보세요.','다른 모양 하나를 찾아 동그라미 하세요.','선을 따라 도형을 그려 보세요.','알파벳을 따라 쓰고 빈칸에 써 보세요.']
+const additions=[
+['방향 찾기','왼쪽 화살표와 같은 방향을 모두 찾아 표시하세요.','↑ ↗ ↑'],
+['크기 비교','가장 큰 원에 동그라미 하세요.','● •'],
+['길이 비교','가장 짧은 막대에 표시하세요.','▂ ▆ ▃'],
+['도형 세기','왼쪽과 같은 도형이 몇 개인지 세어 빈칸에 쓰세요.','★ × ?'],
+['그림자 찾기','왼쪽 도형과 같은 윤곽의 그림자를 찾아보세요.','▲ ▲'],
+['위치 찾기','왼쪽 격자의 점과 같은 자리에 점을 찍으세요.','⊡ → □'],
+['대칭 그리기','점선을 기준으로 왼쪽 그림과 대칭이 되게 오른쪽에 그리세요.','◀ ┊ ▶'],
+['겹친 도형','왼쪽에 겹쳐 있는 도형을 오른쪽에서 모두 찾으세요.','○ △'],
+['순서 기억','왼쪽 기호를 기억한 뒤 가리고 순서대로 그리세요.','+ ○ ?'],
+['숫자 찾기','왼쪽 숫자와 같은 숫자를 모두 찾아 표시하세요.','6 9 6'],
+['글자 구별','왼쪽 글자와 같은 글자를 모두 찾아 표시하세요.','가 카'],
+['짝 찾기','같은 무늬가 있는 두 칸을 선으로 연결하세요.','⊞ ⊟ ⊞'],
+['회전 찾기','왼쪽 배열을 시계 방향으로 90도 돌린 것을 찾으세요.','↻ 90°'],
+['자음 쓰기','자음을 따라 쓴 뒤 혼자 써 보세요.','ㄱ ㄴ'],
+['모음 쓰기','모음을 따라 쓴 뒤 혼자 써 보세요.','ㅏ ㅑ'],
+['받침 쓰기','받침이 있는 글자를 보고 따라 써 보세요.','달'],
+['낱말 쓰기','왼쪽 낱말을 보고 빈칸에 써 보세요.','나무'],
+['문장 베끼기','띄어쓰기에 주의하며 문장을 아래 줄에 옮겨 쓰세요.','가 나.'],
+['빠진 수 쓰기','순서대로 세어 빈칸에 빠진 수를 써 보세요.','1 _ 3'],
+['거꾸로 쓰기','왼쪽의 숫자를 오른쪽 칸에 역순으로 쓰세요.','12→21'],
+['초성 쓰기','각 글자의 첫 자음을 한 칸에 하나씩 써 보세요.','나→ㄴ'],
+['글자 조합','자음과 모음을 합쳐 한 글자로 쓰세요.','ㄱ+ㅏ'],
+['선 안에 그리기','두 선 사이로 선을 그어 출발점과 도착점을 이으세요.','〰'],
+['고리 그리기','왼쪽 고리를 따라 그리고 오른쪽에 이어 그리세요.','ℓℓℓ']
+]
+for(const [name,guide] of additions){names.push(name);guides.push(guide)}
+const cat=i=>((i>=10&&i<=22)||[1,3,5,7].includes(i))?1:2, categories=['전체','시지각','쓰기 발달'],colors=['#303a47','#929aa6','#009e90','#4488e8','#9464da','#ef7979']
+const defaults=i=>({i,title:i?names[i]:'동물 친구와 선 따라 그리기',guide:guides[i],level:0,count:5,line:i===32?2:0,weight:3,color:1,info:true,num:true,seed:0,letters:({4:'가나다라마바',6:'123456',9:'ABCDEF'})[i]||''})
 let s={...defaults(0),doc:'나의 첫 활동지'},filter=0,z=0,view=false
 try{s=JSON.parse(localStorage.othubWorksheetV1||'null')||s}catch{}
 let log=[JSON.stringify(s)],pos=0
@@ -31,13 +58,14 @@ const circle=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`,pat
 const palette=['#ffa858','#42c5ac','#9077e8','#f87987','#609ced']
 function shape(x,y,i,r=13){return `<g transform="translate(${x} ${y}) scale(${r/13})" fill="${palette[i]}">${['<circle r="13"/>','<path d="M0 -15L15 12H-15Z"/>','<rect x="-12" y="-12" width="24" height="24" rx="3"/>','<path d="M0 -15L5 -5 16 -4 8 4 10 15 0 9 -10 15 -8 4 -16 -4 -5 -5Z"/>','<path d="M0 -16L14 0 0 16 -14 0Z"/>'][i]}</g>`}
 function thumb(i){let c=['#18ae99','#ff9354','#7485ec','#986cd8','#f37a83'][i%5]
+if(i>=10)return `<svg viewBox="0 0 108 76" style="background:${c}15">${text(54,48,additions[i-10][2],25,c,700)}</svg>`
 return `<svg viewBox="0 0 108 76" style="background:${c}15">${[
 path('M14 52C38 -30 60 106 94 23',c,3.5,'5 6')+circle(14,52,5,c)+circle(94,23,5,c),
 shape(32,26,0,10)+shape(76,26,1,10)+shape(32,53,2,10)+shape(76,53,0,10),
 path('M25 58L39 21 67 48 84 17',c)+[[25,58],[39,21],[67,48],[84,17]].map(([x,y],j)=>circle(x,y,5,c)+text(x+10,y+2,j+1,11,c)).join(''),
 path('M24 31V13H84V40M24 43V63H84V52M36 13V37H48V49H36M60 63V37H72V51M48 25H72V13',c,4)+circle(24,37,4,'#47b99f')+circle(84,46,4,'#ff9862'),
 text(54,55,'가',48,c,700),shape(19,38,1,9)+shape(43,38,0,9)+shape(67,38,1,9)+text(91,46,'?',23,c,700),text(54,53,'123',36,c,700),arr(4,j=>shape(40+j%2*28,24+Math.floor(j/2)*28,j===2?3:4,10)),path('M54 12L85 61H23Z',c,3,'4 5'),text(54,52,'Aa',37,c,700)][i]}</svg>`}
-function library(){tabs.innerHTML=categories.map((n,i)=>`<button class="${filter===i?'on':''}" onclick="filter=${i};library()">${n}</button>`).join('');tiles.innerHTML=names.map((n,i)=>(!filter||filter===cat(i))&&n.replaceAll(' ','').includes(search.value.replaceAll(' ',''))?`<button class="${s.i===i?'on':''}" onclick="set('i',${i})">${thumb(i)}${n}</button>`:'').join('')||'<small>검색 결과가 없습니다.</small>'}
+function library(){total.textContent=names.length+"종 · "+names.length*3+"가지";tabs.innerHTML=categories.map((n,i)=>`<button class="${filter===i?'on':''}" onclick="filter=${i};library()">${n}</button>`).join('');tiles.innerHTML=names.map((n,i)=>(!filter||filter===cat(i))&&n.replaceAll(' ','').includes(search.value.replaceAll(' ',''))?`<button class="${s.i===i?'on':''}" onclick="set('i',${i})">${thumb(i)}${n}</button>`:'').join('')||'<small>검색 결과가 없습니다.</small>'}
 function seg(k,list){return '<div class="seg">'+list.map((n,i)=>`<button class="${s[k]===i?'on':''}" onclick="set('${k}',${i})">${n}</button>`).join('')+'</div>'}
 function toggle(k,n){return `<div class="row spread">${n}<button class="toggle ${s[k]?'on':''}" aria-label="${n}" aria-pressed="${s[k]}" onclick="set('${k}',!s.${k})"></button></div>`}
 function render(){
@@ -47,7 +75,7 @@ right.innerHTML=`<h3>${icon('sliders-horizontal')}활동지 설정</h3><label>�
 ${[4,6,9].includes(s.i)?`<label>연습할 글자 (한 줄에 한 글자)</label><input maxlength="6" value="${esc(s.letters)}" oninput="set('letters',this.value,false)">`:''}
 <hr><h4>문제 설정</h4><label>난이도</label>${seg('level',['쉬움','보통','어려움'])}
 ${s.i===3?'':`<div class="row spread">문제 수<div class="row"><button class="plain" ${s.count<=3?'disabled':''} onclick="set('count',s.count-1)">${icon('minus')}</button>${s.count}개<button class="plain" ${s.count>=6?'disabled':''} onclick="set('count',s.count+1)">${icon('plus')}</button></div></div>`}
-${[0,3,8].includes(s.i)?`<hr><h4>선 설정</h4>${s.i===3?'':'<label>선 종류</label>'+seg('line',['9 7','1 7',''].map(d=>'<svg width="44" height="14">'+path('M3 7H41','currentColor',2.5,d)+'</svg>'))}
+${[0,3,8,32,33].includes(s.i)?`<hr><h4>선 설정</h4>${s.i===3?'':'<label>선 종류</label>'+seg('line',['9 7','1 7',''].map(d=>'<svg width="44" height="14">'+path('M3 7H41','currentColor',2.5,d)+'</svg>'))}
 <div class="row spread">선 굵기<output id="px">${s.weight}px</output></div><input type="range" min="1" max="7" value="${s.weight}" oninput="px.value=this.value+'px';set('weight',+this.value,false)"><label>선 색상</label><div class="row colors">${colors.map((c,i)=>`<button title="${['검정','회색','청록','파랑','보라','분홍'][i]}" class="${s.color===i?'on':''}" style="--c:${c};background:${c}" onclick="set('color',${i})">${s.color===i?icon('check'):''}</button>`).join('')}</div>`:''}
 <hr><h4>표시 옵션</h4>${toggle('info','이름 및 날짜')}${toggle('num','페이지 번호')}<button class="wide" onclick="set('seed',s.seed+1)">${icon('shuffle')}문제 섞기</button>`
 lucide.createIcons();draw();zoom(0)
@@ -77,8 +105,95 @@ while(a.length){seed=seed*16807%2147483647;let q=a.splice(seed%a.length,1)[0];if
 let edges=new Set();visit(0)
 for(let p=0;p<n*m;p++){let x=p%n,y=Math.floor(p/n);if(!y||!edges.has((p-n)+'/'+p))d+='M'+x+' '+y+'h1';if(p&&(!x||!edges.has((p-1)+'/'+p)))d+='M'+x+' '+y+'v1'}
 return `<g transform="translate(87 208) scale(${unit})">${path(d+'M0 '+m+'h'+n+'M'+n+' 0v'+(m-1),colors[s.color],s.weight/unit)}</g>`+circle(67,208+unit/2,7,'#009e90')+circle(727,208+unit*(m-.5),7,'orange')}
+function extra(j,stroke){
+ const {i,level:l,seed}=s,q=j+seed,u=q%6,N=4+l*2
+ const ink='#364354',teal='#008e80',gray='#b3bfcb'
+ const box=(x,y,w,h=w)=>`<rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="4" fill="none" stroke="${gray}" stroke-width="2"/>`
+ const group=(x,y,a)=>`<g transform="translate(${x} ${y})">${a}</g>`
+ const divider=path('M169 -46V46',gray,2)
+ const row=(n,f,start=102,end=690)=>arr(n,t=>f(start+t*(end-start)/(n-1),t))
+ const pick=n=>(q*7+j*4+Math.floor(q/3)+1)%n
+ if([10,19,20].includes(i)){
+   const symbols=i===10?Array.from('↑↗→↘↓↙←↖'):i===19?Array.from('6908235714'):Array.from(['가카거커고코','나너다더라러','바파버퍼마머','사자차서저처','도토두투드트','고구코쿠교쿄'][u])
+   const a=q%symbols.length,target=symbols[a],p=pick(N)
+   return text(105,15,target,44,teal,700)+divider+row(N,(x,t)=>text(x,14,t===p||((t+q)%5===0&&t!==p+1)?target:symbols[(a+1+(t+q)%(symbols.length-1))%symbols.length],39,ink),218,706)
+ }
+ if(i===11||i===12)return row(N,(x,t)=>{
+   const rank=(t+N-pick(N))%N
+   let h=36+rank*[19,11,7][l]
+   return i===11?circle(x,0,h/2,teal):`<rect x="${x-20}" y="${48-h}" width="40" height="${h}" rx="5" fill="#548ddd"/>`
+ })
+ if(i===13){
+   let n=6+l*3,a=q%5,count=1+(q*3+j)%(n-2)
+   return shape(105,0,a,29)+divider+row(n,(x,t)=>shape(x,(t%2?1:-1)*21,(t*5+q)%n<count?a:(a+1+t%4)%5,17),202,605)+box(687,0,75)
+ }
+ const symbols=['●','▲','■','★','◆','✚','▼','♥']
+ if(i===14){
+   let n=3+l*2,p=pick(n),a=q%8
+   return text(105,19,symbols[a],55,palette[q%5])+divider+row(n,(x,t)=>text(x,18,symbols[(a+t-p+8)%8],50,ink),225,690)
+ }
+ const grid=(x,n,marks,sz=96)=>{
+   let d=sz/n
+   return group(x-sz/2,-sz/2,arr(n+1,t=>path('M0 '+t*d+'h'+sz+'M'+t*d+' 0v'+sz,gray,1.3))+marks.map(m=>circle((m%n+.5)*d,(Math.floor(m/n)+.5)*d,d*.29,ink)).join(''))
+ }
+ if(i===15){
+   let n=3+l
+   return grid(220,n,Array.from({length:l+1},(_,t)=>(q*7+t*(n+1))%(n*n)))+text(397,10,'→',32,teal)+grid(575,n,[])
+ }
+ if(i===16){
+   let n=3+l
+   return arr(17,t=>arr(5,r=>circle(397+(t-8)*27,(r-2)*27,2,gray)))+path('M397 -62V62',teal,2,'4 5')+path('M397 -54'+arr(n-1,t=>'L'+(397-27*(1+(q+t*3)%7))+' '+(Math.round(t*4/(n-2))-2)*27)+'L397 54',ink,3)
+ }
+ if(i===17){
+   let n=2+l
+   return arr(n,t=>group(119+(t-(n-1)/2)*24,(t%2?1:-1)*11,'<g style="fill:none;stroke:#344358;stroke-width:2.2">'+shape(0,0,(q+t)%5,31).replace(/fill="[^"]+"/,'fill="none"')+'</g>'))+path('M229 -48V48',gray,2)+row(5,(x,t)=>shape(x,0,(t*3+u)%5,26),296,692)
+ }
+ if(i===18||i===29||i===30){
+   let n=2+l,word
+   if(i===30)word=[['나무','하늘','연필','포도','가방','우유'],['자동차','강아지','무지개','자전거','개나리','고양이'],['나무늘보','해바라기','바다거북','소방대원','허수아비','놀이공원']][l][u]
+   return arr(n,t=>text(210+(t-(n-1)/2)*65,14,i===18?['○','△','□','＋','◇'][(q+t*3)%5]:i===29?(q*3+t*7+2)%10:word[t],40))+path('M397 -48V48',gray,2,'5 5')+arr(n,t=>box(571+(t-(n-1)/2)*72,0,66))
+ }
+ if(i===21){
+   let n=4+l,p=pick(n),b=(p+2+q%(n-3))%n
+   return row(n,(x,t)=>grid(x,3,[4,(q+(t===b?p:t))%8].map((v,k)=>k&&v>=4?v+1:v),69))
+ }
+ if(i===22){
+   let n=3+l,rotate=v=>v%n*n+n-1-Math.floor(v/n),p=pick(3+l)
+   let marks=[0,1+q%(n-2),n+1,...(l?[n*2]:[]),...(l===2?[n*3+2+u%2]:[])]
+   return grid(105,n,marks)+divider+row(3+l,(x,t)=>{
+     let a=marks
+     for(let k=0;k<(1+(t-p+3+l)%(3+l))%4;k++)a=a.map(rotate)
+     if(l===2 && t===(p+4)%5)a=marks.map(v=>Math.floor(v/n)*n+n-1-v)
+     
+     return grid(x,n,a,82)
+   },232,694)
+ }
+ if(i<=26){
+   let word=['ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ','ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ','달별꽃산곰눈집밤길책손꿈'][i-23]?.[q%[14,10,12][i-23]]||['사과','나비','기차','바다','하늘','구름'][u]
+   let n=word.length===1?6:4
+   return arr(n,t=>{let x=397+(t-(n-1)/2)*(648/n);return box(x,0,word.length===1?96:150,94)+text(x,21,t<n-1-l?word:'',word.length===1?60:52,t?'#c4cbd5':ink)})
+ }
+ if(i===27){
+   let sentence=[['해가 떠요.','비가 와요.','꽃이 펴요.','눈이 와요.','별이 빛나요.','새가 날아요.'],['나는 책을 읽어요.','아이가 공을 차요.','우리는 함께 놀아요.','비가 내려서 시원해요.','바다가 참 넓어요.','강아지가 뛰어가요.'],['오늘은 친구와 함께 공원에 갔습니다.','가방에 연필과 공책을 넣었습니다.','운동장에 빨간 공이 굴러갑니다.','아침에 일어나서 이를 닦습니다.','우리 가족은 주말에 산에 갑니다.','다람쥐가 나무 위로 올라갑니다.']][l][u]
+   return text(83,-19,sentence,27,ink,500,'start')+path('M80 0H714M80 54H714',gray,1.5)
+ }
+ if(i===28)return row(7,(x,t)=>box(x,0,80)+text(x,14,t>0&&t<=5&&(t+u)%5<=l?'':1+q%10+[1,2,5][l]*t,38))
+ if(i===31){
+   let w=['가너도루미보','달별손곰집밤','광쌀땅꿈빵뿔'][l][u].charCodeAt(0)-44032
+   let a=['ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'[Math.floor(w/588)],'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'[Math.floor(w/28)%21]]
+   if(w%28)a.push(' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ'[w%28])
+   return text(300,16,a.join(' + ')+' =',44)+box(594,0,98)
+ }
+ if(i===32){
+   let n=4+l*2,w=576/n,a=(q%2?1:-1)*(23+q%3*5),d=arr(n,t=>'q'+w/2+' '+(t%2?a*2:-a*2)+' '+w+' 0')
+   return [-1,1].map(v=>stroke('M109 '+v*(20-l*6)+d)).join('')+circle(94,0,7,teal)+circle(700,0,7,'orange')
+ }
+ let n=4+l*2,w=600/n,h=32+u*3
+ return path('M97 '+h+'H697',gray,1.4,'5 5')+stroke('M97 '+h+arr(n/2,()=>`c${w*.36} 0 ${w*.98} ${-2*h} ${w*.58} ${-2*h} s${w*.04} ${2*h} ${w*.42} ${2*h}`))
+}
 function question(j){
 let {i,level:l,seed}=s,k=(j+seed)%6,h=840/s.count,stroke=d=>path(d,colors[s.color],s.weight,['9 8','0.5 8',''][s.line])
+if(i>=10)return extra(j,stroke)
 if(!i){
 let n=2+2*l,d='M175 0',w=444/n,a=36+5*l
 if(k===0&&!l)d+='h444'
@@ -90,7 +205,7 @@ let n=4+l*2
 if(i===2)return arr(n,t=>{let x=96+t*600/(n-1),y=Math.sin(t*2+k)*37;return circle(x,y,6,colors[0])+text(x,y-12,t+1,17)})
 if(i===8)return arr(4,t=>`<g transform="translate(${145+t*168} 0)">${stroke(arr(3+(k+t)%(2+l*2),p=>{let r=p*Math.PI*2/(3+(k+t)%(2+l*2));return (p?'L':'M')+45*Math.sin(r)+' '+(-45*Math.cos(r))})+'Z')}</g>`)
 if(s.letters||[4,6,9].includes(i)){let letters=Array.from(s.letters),letter=letters[(j+seed)%letters.length]||'';return arr(6,t=>`<g transform="translate(${82+t*107} -50)"><rect width="100" height="100" fill="none" stroke="#b9c3cf"/>${path('M50 0V100M0 50H100','#d4dbe2',1,'4 4')}${text(50,76,t<5-l?letter:'',72,t?'#ccd1d8':'#263441')}</g>`)}
-let target=(j+seed)%5,answer=(k*3+j+1)%n
+let target=(j+seed)%5,answer=(k*2+j+1)%n
 if(i===5)return arr(7,t=>t===6?'<rect x="652" y="-36" width="72" height="72" fill="none" stroke="#9ba9bb" stroke-width="2" stroke-dasharray="6 5"/>':shape(105+t*97,0,(target+t%(2+l))%5,26))
 return (i===1?shape(104,0,target,32)+path('M166 -40V40','#dee3ea',2):'')+arr(n,t=>shape((i===1?225:100)+t*(i===1?460:590)/(n-1),0,i===1?(t===answer?target:(target+1+t%4)%5):t===answer?(target+1)%5:target,24))
 }
